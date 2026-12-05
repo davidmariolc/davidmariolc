@@ -1,6 +1,6 @@
 # Hi there, I'm [David Licla](https://www.davidmariolc.dev/) — @davidmariolc 👋
 
-**Frontend Engineer** focused on building fast, scalable, and accessible products from Ica, Perú 🇵🇪.
+**Software Engineer** focused on building fast, scalable, and accessible products from Ica, Perú 🇵🇪.
 
 Organizer at [Google Developer Groups Ica](https://gdg.community.dev/gdg-ica/).
 

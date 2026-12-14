@@ -2,7 +2,7 @@
 
 **Software Engineer** focused on building fast, scalable, and accessible products from Ica, Perú 🇵🇪.
 
-Organizer at [Google Developer Groups Ica](https://gdg.community.dev/gdg-ica/).
+OpenAI Codex Ambassador and Organizer at [Google Developer Groups Ica](https://gdg.community.dev/gdg-ica/).
 
 ### What I focus on
 
